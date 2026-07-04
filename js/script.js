@@ -15,7 +15,6 @@ document.addEventListener('DOMContentLoaded', initApp);
 function initApp() {
     // تشغيل كل مجموعة من الميزات عند بدء الصفحة.
     initHeaderScroll();
-    initScrollFeatures();
     initProductFeatures();
     initNewsletterForm();
     initContactFormValidation();
