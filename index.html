@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUXORA - Premium luxury furniture store offering exquisite handcrafted pieces for elegant homes. Discover our exclusive collection of sofas, dining sets, bedroom furniture, and more.">
+    <meta name="keywords" content="luxury furniture, premium furniture, handcrafted furniture, elegant home decor, designer sofas, dining tables, bedroom sets">
+    <meta name="author" content="LUXORA">
+    <title>LUXORA - Premium Luxury Furniture Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md navbar-custom" role="navigation" aria-label="Main navigation">
+            <div class="container d-flex align-items-center">
+                <a href="index.html" class="logo navbar-brand me-3" aria-label="LUXORA Home">
+                    <span class="logo-text">LUXORA</span>
+                </a>
+
+                <div class="collapse navbar-collapse flex-grow-1 justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="d-flex align-items-center ms-auto">
+                    <div class="nav-actions d-flex align-items-center gap-3">
+                        <a href="#" class="btn-icon" aria-label="User Account">
+                            <i class="fa-regular fa-user"></i>
+                        </a>
+                        <button class="btn-icon" type="button" aria-label="Wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn-icon" type="button" aria-label="Cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </button>
+                    </div>
+
+                    <button class="navbar-toggler ms-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-label="Hero">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 hero-content">
+                        <h1>Elevate Your Living Space</h1>
+                        <p>Discover our exclusive collection of handcrafted luxury furniture, designed to transform your home into a sanctuary of elegance and comfort.</p>
+                        <div class="hero-actions d-flex flex-wrap gap-3">
+                            <a href="products.html" class="btn btn-primary">Explore Collection</a>
+                            <a href="about.html" class="btn btn-outline">Our Story</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 hero-image">
+                        <div class="hero-visual" role="img" aria-label="Luxury living room with elegant sofa and coffee table"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-collection" aria-label="Featured Collection">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2>Featured Collection</h2>
+                    <p>Curated pieces that define modern luxury</p>
+                </header>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <article class="card card-product h-100">
+                            <div class="card-badge">New</div>
+                            <button class="card-wishlist" type="button" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <img src="assets/images/product-1.jpg" alt="Milano Velvet Sofa" class="card-image" loading="lazy">
+                            <div class="card-content">
+                                <p class="card-subtitle">Living Room</p>
+                                <h3 class="card-title">Milano Velvet Sofa</h3>
+                                <p class="card-description">Luxurious Italian velvet with gold-plated accents</p>
+                                <p class="card-price">$299</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="products.html" class="btn btn-outline btn-sm">View Details</a>
+                                <button class="btn btn-primary btn-sm" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="card card-product h-100">
+                            <div class="card-badge">Bestseller</div>
+                            <button class="card-wishlist" type="button" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <img src="assets/images/product-2.jpg" alt="Florence Dining Table" class="card-image" loading="lazy">
+                            <div class="card-content">
+                                <p class="card-subtitle">Dining Room</p>
+                                <h3 class="card-title">Florence Dining Table</h3>
+                                <p class="card-description">Solid walnut with marble inlay top</p>
+                                <p class="card-price">$899</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="products.html" class="btn btn-outline btn-sm">View Details</a>
+                                <button class="btn btn-primary btn-sm" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="card card-product h-100">
+                            <button class="card-wishlist" type="button" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <img src="assets/images/product-3a.jpg" alt="Royal Wingback Chair" class="card-image" loading="lazy">
+                            <div class="card-content">
+                                <p class="card-subtitle">Living Room</p>
+                                <h3 class="card-title">Royal Wingback Chair</h3>
+                                <p class="card-description">Hand-stitched leather with brass nailheads</p>
+                                <p class="card-price">$149</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="products.html" class="btn btn-outline btn-sm">View Details</a>
+                                <button class="btn btn-primary btn-sm" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="card card-product h-100">
+                            <div class="card-badge">Exclusive</div>
+                            <button class="card-wishlist" type="button" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <img src="assets/images/product-4.jpg" alt="Venetian Mirror" class="card-image" loading="lazy">
+                            <div class="card-content">
+                                <p class="card-subtitle">Decor</p>
+                                <h3 class="card-title">Venetian Mirror</h3>
+                                <p class="card-description">Hand-etched glass with ornate gold frame</p>
+                                <p class="card-price">$899</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="products.html" class="btn btn-outline btn-sm">View Details</a>
+                                <button class="btn btn-primary btn-sm" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="section-footer text-center">
+                    <a href="products.html" class="btn btn-outline-gold">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories" aria-label="Product Categories">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2>Shop by Category</h2>
+                    <p>Find the perfect piece for every room</p>
+                </header>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html?category=living" class="category-card">
+                            <img src="assets/images/living room.jpg" alt="Living Room Furniture" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Living Room</h3>
+                                <p>Sofas, Armchairs, Coffee Tables</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html?category=dining" class="category-card">
+                            <img src="assets/images/category-dining.jpg" alt="Dining Room Furniture" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Dining Room</h3>
+                                <p>Dining Tables, Chairs, Sideboards</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html?category=bedroom" class="category-card">
+                            <img src="assets/images/category-bedroom.jpg" alt="Bedroom Furniture" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Bedroom</h3>
+                                <p>Beds, Nightstands, Dressers</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us" aria-label="Why Choose LUXORA">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2>Why Choose LUXORA</h2>
+                    <p>Experience the difference of true craftsmanship</p>
+                </header>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <article class="feature-card h-100">
+                            <div class="feature-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h3>Handcrafted Excellence</h3>
+                            <p>Each piece is meticulously crafted by master artisans with decades of experience, ensuring unparalleled quality and attention to detail.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="feature-card h-100">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Premium Materials</h3>
+                            <p>We source only the finest materials from around the world – Italian leather, solid hardwoods, and premium fabrics that stand the test of time.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="feature-card h-100">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3>Lifetime Warranty</h3>
+                            <p>Our commitment to quality is backed by a comprehensive lifetime warranty, giving you peace of mind with every purchase.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="feature-card h-100">
+                            <div class="feature-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <h3>White Glove Delivery</h3>
+                            <p>Enjoy complimentary white glove delivery service, including professional assembly and placement in your home.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="statistics" aria-label="Our Statistics">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-item">
+                            <p class="stat-number">25+</p>
+                            <p class="stat-label">Years of Excellence</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-item">
+                            <p class="stat-number">50K+</p>
+                            <p class="stat-label">Happy Customers</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-item">
+                            <p class="stat-number">1000+</p>
+                            <p class="stat-label">Unique Designs</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-item">
+                            <p class="stat-number">15</p>
+                            <p class="stat-label">Showroom Locations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" aria-label="Customer Testimonials">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2>What Our Clients Say</h2>
+                    <p>Real stories from discerning homeowners</p>
+                </header>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <article class="testimonial-card h-100">
+                            <div class="testimonial-author d-flex align-items-center gap-3">
+                                <img src="assets/images/living room.jpg" alt="Sarah Ahmed" loading="lazy">
+                                <div>
+                                    <p class="author-name">Sarah Ahmed</p>
+                                    <p class="author-location">Palstine, Gaza</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                <p>"The Milano Sofa transformed our living room into a space of pure elegance. The craftsmanship is exceptional, and the comfort is unmatched. LUXORA has earned a customer for life."</p>
+                            </blockquote>
+                            <div class="testimonial-rating">
+                                <span>★★★★★</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="testimonial-card h-100">
+                            <div class="testimonial-author d-flex align-items-center gap-3">
+                                <img src="assets/images/perso1.jpg" alt="Ali Hassan" loading="lazy">
+                                <div>
+                                    <p class="author-name">Ali Hassan</p>
+                                    <p class="author-location">Palstine, Naples</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                <p>"From the initial consultation to the white glove delivery, every aspect of our experience was flawless. The Florence Dining Table is now the centerpiece of our home."</p>
+                            </blockquote>
+                            <div class="testimonial-rating">
+                                <span>★★★★</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="testimonial-card h-100">
+                            <div class="testimonial-author d-flex align-items-center gap-3">
+                                <img src="assets/images/perso2.jpg" alt="Hamzah Khaled" loading="lazy">
+                                <div>
+                                    <p class="author-name">Hamzah Khaled</p>
+                                    <p class="author-location">Palstine, Khanyounes</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                <p>"I've purchased furniture from many luxury brands, but LUXORA stands apart. The attention to detail and quality of materials is simply extraordinary. Highly recommend."</p>
+                            </blockquote>
+                            <div class="testimonial-rating">
+                                <span>★★★★★</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" aria-label="Newsletter Signup">
+            <div class="container">
+                <div class="newsletter-content text-center">
+                    <h2>Join the LUXORA Circle</h2>
+                    <p>Subscribe to receive exclusive offers, new collection previews, and design inspiration delivered to your inbox.</p>
+                    <form class="newsletter-form d-flex flex-column flex-md-row gap-3" action="#" method="POST">
+                        <label for="newsletter-email" class="visually-hidden">Email Address</label>
+                        <input type="email" id="newsletter-email" name="email" class="form-control newsletter-input" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-disclaimer">By subscribing, you agree to our Privacy Policy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="row g-4 footer-top">
+                <div class="col-lg-4 col-md-6 footer-brand">
+                    <h2 class="footer-logo">LUXORA</h2>
+                    <p>Crafting timeless elegance for discerning homes since 1999. Every piece tells a story of exceptional craftsmanship and uncompromising quality.</p>
+                    <div class="social-links d-flex gap-3">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h3>Quick Links</h3>
+                    <nav aria-label="Footer navigation">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h3>Categories</h3>
+                    <nav aria-label="Category navigation">
+                        <ul>
+                            <li><a href="products.html?category=living">Living Room</a></li>
+                            <li><a href="products.html?category=dining">Dining Room</a></li>
+                            <li><a href="products.html?category=bedroom">Bedroom</a></li>
+                            <li><a href="products.html?category=office">Home Office</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h3>Customer Care</h3>
+                    <nav aria-label="Customer care navigation">
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Shipping &amp; Delivery</a></li>
+                            <li><a href="#">Returns &amp; Exchanges</a></li>
+                            <li><a href="#">Warranty</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-contact">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p>LUXORA</p>
+                        <p>Palstine, Gaza P980</p>
+                        <p><a href="tel:+970592630530">(+970) 592630530 </a></p>
+                        <p><a href="mailto:ebantbaeil2004@gmail.com">hello@luxora.com</a></p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom pt-4 mt-4">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                    <p class="mb-0">&copy; 2025 LUXORA. All rights reserved.</p>
+                    <nav aria-label="Legal navigation">
+                        <ul class="d-flex gap-3 mb-0 list-unstyled">
+                            <li><span>Privacy Policy</span></li>
+                            <li><span>Terms of Service</span></li>
+                            <li><span>Cookie Policy</span></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
